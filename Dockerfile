@@ -34,6 +34,7 @@ ENV PGID=$PGID
 ENV PORT=8080
 USER root
 
+# TODO: can probably reduce layers here by collapsing these COPY commands
 RUN set -eux \
     && apk add --no-cache nodejs npm
 
